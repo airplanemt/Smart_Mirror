@@ -1,5 +1,6 @@
 import tkinter as tk
 from clock import Clock
+from news import NewsHeadline
 
 
 class SmartMirror:
@@ -17,6 +18,12 @@ class SmartMirror:
             anchor="nw",
             padx=40,
             pady=40
+        )
+
+        self.headline = NewsHeadline(self.root)
+        self.headline.frame.pack(
+            anchor="s",
+            expand=True,
         )
 
         self.exit_button = tk.Button(
