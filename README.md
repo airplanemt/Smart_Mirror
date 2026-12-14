@@ -108,6 +108,17 @@ Check each screen, change a setting and reopen the app, then try it with Wi-Fi o
 ### Settings
 <img width="700" alt="Settings screen" src="https://github.com/user-attachments/assets/1e4f9642-bd48-450f-8761-dae6965ac9ef" />
 
+## Future implementations
+
+- **Raspberry Pi and mirror:** test on a Raspberry Pi with a touchscreen behind a two-way mirror.
+- **Start automatically:** open the app when the Pi turns on.
+- **On-screen keyboard:** type a custom location without a physical keyboard.
+- **City search:** find a location by name instead of latitude and longitude.
+- **Weather icons:** show a picture next to each condition.
+- **Hourly forecast:** add a view of the next 24 hours.
+- **News choices:** let users pick their own news sources.
+- **Night mode:** dim the text at night.
+
 ## Problems we fixed
 
 - A bad or missing news feed could crash the app. It now shows a message and retries.
