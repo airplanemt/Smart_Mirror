@@ -3,7 +3,8 @@ from datetime import datetime
 
 
 class Clock:
-    def __init__(self, parent):
+    def __init__(self, parent, config):
+        self.config = config
         self.frame = tk.Frame(parent, bg="black")
 
         self.time_label = tk.Label(
@@ -27,7 +28,10 @@ class Clock:
     def update_clock(self):
         now = datetime.now()
 
-        current_time = now.strftime("%I:%M:%S %p")
+        if self.config["time_format"] == "24h":
+            current_time = now.strftime("%H:%M:%S")
+        else:
+            current_time = now.strftime("%I:%M:%S %p")
         current_date = now.strftime("%A, %B %d, %Y")
 
         self.time_label.config(text=current_time)

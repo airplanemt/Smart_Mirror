@@ -122,13 +122,18 @@ class NewsHeadline:
         title = self.headlines[self.index][0]
         self.label.config(text=f"BREAKING NEWS: {title}")
 
-    def rotate(self):
+    def next_headline(self):
         if self.headlines:
             # % wraps the position back to 0 after the last headline.
             self.index = (self.index + 1) % len(self.headlines)
             self.show_headline()
+
+    def rotate(self):
+        self.next_headline()
         self.frame.after(ROTATE_MS, self.rotate)
 
     def open_story(self, event=None):
         if self.headlines:
+            # Leave fullscreen so the browser is not hidden behind the mirror.
+            self.frame.winfo_toplevel().attributes("-fullscreen", False)
             webbrowser.open_new(self.headlines[self.index][1])
