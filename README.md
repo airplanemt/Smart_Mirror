@@ -91,6 +91,12 @@ Delete that file to go back to the defaults.
 
 Check each screen, change a setting and reopen the app, then try it with Wi-Fi off.
 
+## Problems we fixed
+
+- A bad or missing news feed could crash the app. It now shows a message and retries.
+- Slow downloads could freeze the screen. They now run in the background.
+- News downloaded every 5 seconds. It now downloads every 30 minutes.
+
 ## Screenshots
 
 ### Before: clock and news
@@ -108,24 +114,26 @@ Check each screen, change a setting and reopen the app, then try it with Wi-Fi o
 ### Settings
 <img width="700" alt="Settings screen" src="https://github.com/user-attachments/assets/1e4f9642-bd48-450f-8761-dae6965ac9ef" />
 
-## Future implementations
+## Future possibilities and implementations
 
-- **Raspberry Pi and mirror:** test on a Raspberry Pi with a touchscreen behind a two-way mirror.
+### Mirror hardware
+- **Raspberry Pi:** run the app on a Pi behind a two-way mirror.
+- **Infrared touch frame:** add touch control around the mirror glass.
 - **Start automatically:** open the app when the Pi turns on.
+
+### Easier control
 - **On-screen keyboard:** type a custom location without a physical keyboard.
 - **City search:** find a location by name instead of latitude and longitude.
+- **Remote settings:** change settings from a phone or computer.
+- **Simple updates:** add a button or script that downloads the newest version from GitHub.
+
+### New features
 - **Weather icons:** show a picture next to each condition.
-- **Hourly forecast:** add a view of the next 24 hours.
-- **News choices:** let users pick their own news sources.
+- **Hourly forecast:** view the next 24 hours.
+- **News choices:** pick your own news sources.
 - **Night mode:** dim the text at night.
 
-## Problems we fixed
-
-- A bad or missing news feed could crash the app. It now shows a message and retries.
-- Slow downloads could freeze the screen. They now run in the background.
-- News downloaded every 5 seconds. It now downloads every 30 minutes.
-
-
+*These are planned ideas and are not built or tested yet.*
 
 ## Credits
 
