@@ -138,4 +138,4 @@ Check each screen, change a setting and reopen the app, then try it with Wi-Fi o
 ## Credits
 
 Team project by maksymt, Zachary and Charangutan. AI assistance (Claude) was used for final
-code review, parts of the implementation and documentation.
+code review and parts of the implementation.
