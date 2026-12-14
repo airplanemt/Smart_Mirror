@@ -83,7 +83,18 @@ Delete that file to go back to the defaults.
 - The news feeds depend on a third-party service.
 - Not yet tested on a Raspberry Pi or a physical touchscreen.
 
+## To Run Tests 
+.\.venv\Scripts\python.exe main.py                                                      
+<img width="1806" height="1187" alt="Screenshot 2026-12-14 012942" src="https://github.com/user-attachments/assets/1e4f9642-bd48-450f-8761-dae6965ac9ef" />
+<img width="1837" height="1193" alt="Screenshot 2026-12-14 012930" src="https://github.com/user-attachments/assets/57ad8575-c75c-4181-9386-4eb01467c766" />
+<img width="1912" height="1195" alt="Screenshot 2026-12-14 012919" src="https://github.com/user-attachments/assets/f4a97a4d-4f99-4940-867e-ebe5ac413bcc" />
+<img width="1902" height="1168" alt="Screenshot 2026-12-14 011627" src="https://github.com/user-attachments/assets/19183b69-fd08-4d2a-a31e-f818f79b9b98" />
+<img width="1917" height="1198" alt="Screenshot 2026-12-14 011330" src="https://github.com/user-attachments/assets/911af262-2df7-4058-9c2d-ca8344f81d64" />
+
+
+
+
 ## Credits
 
-Team project by maksymt, Zachary and Charangutan. AI assistance (Claude) was used for
+Team project by maksymt, Zachary and Charangutan. AI assistance (Claude) was used for final
 code review, parts of the implementation and documentation.
