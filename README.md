@@ -83,14 +83,36 @@ Delete that file to go back to the defaults.
 - The news feeds depend on a third-party service.
 - Not yet tested on a Raspberry Pi or a physical touchscreen.
 
-## To Run Tests 
-.\.venv\Scripts\python.exe main.py                                                      
-<img width="1806" height="1187" alt="Screenshot 2026-12-14 012942" src="https://github.com/user-attachments/assets/1e4f9642-bd48-450f-8761-dae6965ac9ef" />
-<img width="1837" height="1193" alt="Screenshot 2026-12-14 012930" src="https://github.com/user-attachments/assets/57ad8575-c75c-4181-9386-4eb01467c766" />
-<img width="1912" height="1195" alt="Screenshot 2026-12-14 012919" src="https://github.com/user-attachments/assets/f4a97a4d-4f99-4940-867e-ebe5ac413bcc" />
-<img width="1902" height="1168" alt="Screenshot 2026-12-14 011627" src="https://github.com/user-attachments/assets/19183b69-fd08-4d2a-a31e-f818f79b9b98" />
-<img width="1917" height="1198" alt="Screenshot 2026-12-14 011330" src="https://github.com/user-attachments/assets/911af262-2df7-4058-9c2d-ca8344f81d64" />
+## How to test
 
+```powershell
+.\.venv\Scripts\python.exe main.py
+```
+
+Check each screen, change a setting and reopen the app, then try it with Wi-Fi off.
+
+## Screenshots
+
+### Before: clock and news
+<img width="700" alt="First version with clock and headline" src="https://github.com/user-attachments/assets/911af262-2df7-4058-9c2d-ca8344f81d64" />
+
+### After the news fix: loads in the background
+<img width="700" alt="Version with reliable news loading" src="https://github.com/user-attachments/assets/19183b69-fd08-4d2a-a31e-f818f79b9b98" />
+
+### Final home screen
+<img width="700" alt="Home screen with clock, weather, news and buttons" src="https://github.com/user-attachments/assets/f4a97a4d-4f99-4940-867e-ebe5ac413bcc" />
+
+### 7-day forecast
+<img width="700" alt="Forecast screen" src="https://github.com/user-attachments/assets/57ad8575-c75c-4181-9386-4eb01467c766" />
+
+### Settings
+<img width="700" alt="Settings screen" src="https://github.com/user-attachments/assets/1e4f9642-bd48-450f-8761-dae6965ac9ef" />
+
+## Problems we fixed
+
+- A bad or missing news feed could crash the app. It now shows a message and retries.
+- Slow downloads could freeze the screen. They now run in the background.
+- News downloaded every 5 seconds. It now downloads every 30 minutes.
 
 
 
